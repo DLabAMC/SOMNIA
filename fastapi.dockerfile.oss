@@ -1,0 +1,23 @@
+# Online / public build: install from PyPI (no local wheel COPY).
+# Usage:
+#   docker compose -f docker-compose.oss.yml build
+# Air-gapped lab hosts: use fastapi.dockerfile + pre-downloaded wheels instead.
+# python:3.10 (full) is easier on hosts that already cache that tag; slim also works online.
+FROM python:3.10
+
+WORKDIR /app
+
+COPY fastapi/requirements.oss.txt /app/requirements.txt
+RUN pip install --no-cache-dir -r /app/requirements.txt
+
+COPY fastapi /app
+
+# StaticFiles mounts /shared at import time; compose bind-mounts host EDF path here.
+RUN mkdir -p /shared/data/edf_transform_v4 /shared/user_submit /shared/data/user_account /shared/results
+
+# Public evaluation runner (compose may overlay with ./shared/run_test.py).
+COPY shared/run_test.py /shared/run_test.py
+
+ENV PYTHONPATH=/app
+
+CMD ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8000", "--log-level", "info", "--no-access-log"]

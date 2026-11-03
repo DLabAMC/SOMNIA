@@ -1,0 +1,6 @@
+# This repository's API dependencies live in:
+#   fastapi/requirements.txt          (lab / air-gapped pin list)
+#   fastapi/requirements.oss.txt      (PyPI install list for public builds)
+#
+# Do not commit Anaconda/env dumps with file:// paths into the public tree.
+# See docs/BUILD.md

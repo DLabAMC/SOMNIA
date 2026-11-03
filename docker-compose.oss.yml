@@ -1,0 +1,146 @@
+# Portable public demo (no ASAN mounts, no paper_analysis, no forced NVIDIA runtime).
+# Usage:
+#   cp .env.example .env   # fill SECRET_KEY, REDIS_PASSWORD, Mongo passwords
+#   mkdir -p data/edf/data/edf_transform_v4
+#   docker compose -f docker-compose.oss.yml up --build
+version: "3.8"
+
+services:
+  mongo:
+    image: mongo:7.0.8
+    restart: unless-stopped
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: ${MONGO_ROOT_USER}
+      MONGO_INITDB_ROOT_PASSWORD: ${MONGO_ROOT_PASSWORD}
+    volumes:
+      - mongo_data:/data/db
+      - ./data/mongo-init:/docker-entrypoint-initdb.d:ro
+    ports:
+      - "27017:27017"
+    networks:
+      - backend_network
+
+  redis:
+    image: redis:7.2.4
+    restart: unless-stopped
+    command: >
+      redis-server --requirepass "${REDIS_PASSWORD}" --save 60 1 --loglevel warning
+    healthcheck:
+      test: ["CMD", "redis-cli", "-a", "${REDIS_PASSWORD}", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 5
+    volumes:
+      - redis_data:/data
+    ports:
+      - "6379:6379"
+    networks:
+      - backend_network
+
+  fastapi:
+    image: m3dt-fastapi
+    restart: unless-stopped
+    depends_on:
+      redis:
+        condition: service_healthy
+      mongo:
+        condition: service_started
+    build:
+      context: ./
+      dockerfile: fastapi.dockerfile.oss
+    volumes:
+      - ./fastapi:/app
+      - ${EXTERNAL_MOUNT_PATH:-./data/edf}:/shared
+      # Evaluation runner (must be at /shared/run_test.py)
+      - ./shared/run_test.py:/shared/run_test.py:ro
+    ports:
+      - "8000:8000"
+    environment:
+      SECRET_KEY: ${SECRET_KEY}
+      ACCESS_TOKEN_EXPIRE_MINUTES: ${ACCESS_TOKEN_EXPIRE_MINUTES:-300}
+      MONGODB_HOST: mongo
+      MONGODB_PORT: 27017
+      MONGODB_USER: ${MONGO_ADMIN_USER}
+      MONGODB_PASSWORD: ${MONGO_ADMIN_PASSWORD}
+      REDIS_HOST: redis
+      REDIS_PORT: 6379
+      REDIS_PASSWORD: ${REDIS_PASSWORD}
+      MAIL_USERNAME: ${MAIL_USERNAME:-}
+      MAIL_PASSWORD: ${MAIL_PASSWORD:-}
+      MAIL_FROM: ${MAIL_FROM:-}
+      MAIL_ADMIN: ${MAIL_ADMIN:-}
+      MAIL_PORT: ${MAIL_PORT:-587}
+      MAIL_SERVER: ${MAIL_SERVER:-smtp.gmail.com}
+      BUSINESS_API_KEY: ${BUSINESS_API_KEY:-}
+      PYTHONPATH: /app
+      EXTERNAL_MOUNT_PATH: ${EXTERNAL_MOUNT_PATH:-./data/edf}
+      EDF_TRANSFORM_DIR: ${EDF_TRANSFORM_DIR:-/shared/data/edf_transform_v4}
+    networks:
+      - backend_network
+
+  worker:
+    image: m3dt-fastapi
+    restart: unless-stopped
+    depends_on:
+      redis:
+        condition: service_healthy
+      fastapi:
+        condition: service_started
+    build:
+      context: ./
+      dockerfile: fastapi.dockerfile.oss
+    command: python /app/app/worker.py
+    volumes:
+      - ./fastapi:/app
+      - ${EXTERNAL_MOUNT_PATH:-./data/edf}:/shared
+      - ./shared/run_test.py:/shared/run_test.py:ro
+    environment:
+      SECRET_KEY: ${SECRET_KEY}
+      ACCESS_TOKEN_EXPIRE_MINUTES: ${ACCESS_TOKEN_EXPIRE_MINUTES:-300}
+      MONGODB_HOST: mongo
+      MONGODB_PORT: 27017
+      MONGODB_USER: ${MONGO_ADMIN_USER}
+      MONGODB_PASSWORD: ${MONGO_ADMIN_PASSWORD}
+      REDIS_HOST: redis
+      REDIS_PORT: 6379
+      REDIS_PASSWORD: ${REDIS_PASSWORD}
+      MAIL_USERNAME: ${MAIL_USERNAME:-}
+      MAIL_PASSWORD: ${MAIL_PASSWORD:-}
+      MAIL_FROM: ${MAIL_FROM:-}
+      MAIL_ADMIN: ${MAIL_ADMIN:-}
+      PYTHONPATH: /app
+      EXTERNAL_MOUNT_PATH: ${EXTERNAL_MOUNT_PATH:-./data/edf}
+      EDF_TRANSFORM_DIR: ${EDF_TRANSFORM_DIR:-/shared/data/edf_transform_v4}
+    networks:
+      - backend_network
+
+  react:
+    image: m3dt-react
+    restart: unless-stopped
+    depends_on:
+      - mongo
+    build:
+      context: ./
+      dockerfile: react.dockerfile
+    volumes:
+      - ./farm-react:/app
+      - /app/node_modules
+    ports:
+      - "3000:3000"
+    environment:
+      CHOKIDAR_USEPOLLING: "true"
+      REACT_APP_ENDPOINT_URL: ${REACT_APP_ENDPOINT_URL:-http://localhost:8000}
+      REACT_APP_CONTACT_EMAIL: ${REACT_APP_CONTACT_EMAIL:-dlab.amc@gmail.com}
+      REACT_APP_SITE_NAME: ${REACT_APP_SITE_NAME:-SOMNIA}
+      REACT_APP_SITE_URL: ${REACT_APP_SITE_URL:-https://example.com}
+    command: npm start -- --watch
+    networks:
+      - backend_network
+
+volumes:
+  mongo_data:
+  redis_data:
+
+networks:
+  backend_network:
+    driver: bridge

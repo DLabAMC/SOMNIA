@@ -1,0 +1,54 @@
+# MongoDB data directories
+data/mongo/.mongodb/
+data/mongo/diagnostic.data/
+data/mongo/journal/
+data/mongo/*.wt
+data/mongo/*.lock
+data/mongo/WiredTiger*
+
+# Redis / local volumes
+data/redis/
+data/edf/
+data/mongo-express/
+logs/
+
+# Offline wheels / CUDA bundles (lab only; never needed for OSS build)
+**/packages/
+**/cuda118_packages/
+**/sleepECG_packages/
+*.whl
+*.tar.gz
+
+# Internal / clinical / analysis (not for public image context)
+paper_analysis/
+legacy_file/
+.agent-backups/
+
+# Secrets and VCS
+.env
+.git/
+**/.env
+
+# Python / Node junk
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv*/
+**/node_modules/
+**/build/
+.tox/
+.coverage
+.coverage.*
+.cache
+*.log
+.mypy_cache/
+.pytest_cache/
+.hypothesis/
+
+# Archives
+*.tar
+*.zip

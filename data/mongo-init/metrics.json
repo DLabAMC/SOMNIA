@@ -1,0 +1,1344 @@
+[
+    {
+        "parameter_name": "trt",
+        "parameter_type": "float",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "tst",
+        "parameter_type": "float",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "lights_out",
+        "parameter_type": "float",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "lights_on",
+        "parameter_type": "float",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "sleep_period",
+        "parameter_type": "float",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "waso",
+        "parameter_type": "float",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "sleep_onset",
+        "parameter_type": "float",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "sleep_efficiency",
+        "parameter_type": "float",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "s1",
+        "parameter_type": "float",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "s2",
+        "parameter_type": "float",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "s3",
+        "parameter_type": "float",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "r",
+        "parameter_type": "float",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "w",
+        "parameter_type": "float",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "sleep_latency",
+        "parameter_type": "float",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "sleep_latency_to_n1",
+        "parameter_type": "float",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "sleep_latency_to_n2",
+        "parameter_type": "float",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "sleep_latency_to_n3",
+        "parameter_type": "float",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "sleep_r_latency_from_sleep_onset",
+        "parameter_type": "float",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "s1_tst",
+        "parameter_type": "float",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "s2_tst",
+        "parameter_type": "float",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "s3_tst",
+        "parameter_type": "float",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "sr_tst",
+        "parameter_type": "float",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "s1_sleep_period",
+        "parameter_type": "float",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "s2_sleep_period",
+        "parameter_type": "float",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "s3_sleep_period",
+        "parameter_type": "float",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "sr_sleep_period",
+        "parameter_type": "float",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "w_sleep_period",
+        "parameter_type": "float",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "apnea_arousals_num",
+        "parameter_type": "int",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "apnea_arousals_idx",
+        "parameter_type": "float",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "lm_arousals_num",
+        "parameter_type": "int",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "lm_arousals_idx",
+        "parameter_type": "float",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "desaturation_num",
+        "parameter_type": "int",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "desaturation_idx",
+        "parameter_type": "float",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "respiratory_arousals_num",
+        "parameter_type": "int",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "respiratory_arousals_idx",
+        "parameter_type": "float",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "user_defined_arousals_num",
+        "parameter_type": "int",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "user_defined_arousals_idx",
+        "parameter_type": "float",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "spontaneous_arousals_num",
+        "parameter_type": "int",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "spontaneous_arousals_idx",
+        "parameter_type": "float",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "hypopnea_arousals_num",
+        "parameter_type": "int",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "hypopnea_arousals_idx",
+        "parameter_type": "float",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "plm_arousals_num",
+        "parameter_type": "int",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "plm_arousals_idx",
+        "parameter_type": "float",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "snore_arousals_num",
+        "parameter_type": "int",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "snore_arousals_idx",
+        "parameter_type": "float",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "total_arousals_num",
+        "parameter_type": "int",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "total_arousals_idx",
+        "parameter_type": "float",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "ahi",
+        "parameter_type": "float",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "total_apnea_num",
+        "parameter_type": "int",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "total_apnea_idx",
+        "parameter_type": "float",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "oa_num",
+        "parameter_type": "int",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "oa_idx",
+        "parameter_type": "float",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "ca_num",
+        "parameter_type": "int",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "ca_idx",
+        "parameter_type": "float",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "ma_num",
+        "parameter_type": "int",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "ma_idx",
+        "parameter_type": "float",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "oh_num",
+        "parameter_type": "int",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "oh_idx",
+        "parameter_type": "float",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "ch_num",
+        "parameter_type": "int",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "ch_idx",
+        "parameter_type": "float",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "total_hypopnea_num",
+        "parameter_type": "int",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "total_hypopnea_idx",
+        "parameter_type": "float",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "oahi_num",
+        "parameter_type": "int",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "oahi_idx",
+        "parameter_type": "float",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "cahi_num",
+        "parameter_type": "int",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "cahi_idx",
+        "parameter_type": "float",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "rdi_idx",
+        "parameter_type": "float",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "rera_num",
+        "parameter_type": "int",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "rera_idx",
+        "parameter_type": "float",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "odi_idx",
+        "parameter_type": "float",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "snore_time",
+        "parameter_type": "float",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "snore_pct",
+        "parameter_type": "float",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "hypoventilation_num",
+        "parameter_type": "float",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "hypoventilation_idx",
+        "parameter_type": "float",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "cheyne_stokes_num",
+        "parameter_type": "float",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "cheyne_stokes_tst",
+        "parameter_type": "float",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "rmi_num",
+        "parameter_type": "int",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "rmi_idx",
+        "parameter_type": "float",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "periodic_breathing_num",
+        "parameter_type": "int",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "periodic_breathing_idx",
+        "parameter_type": "float",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "total_lm_num",
+        "parameter_type": "int",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "total_lm_idx",
+        "parameter_type": "float",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "total_plm_num",
+        "parameter_type": "int",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "total_plm_idx",
+        "parameter_type": "float",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "supine_num",
+        "parameter_type": "int",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "supine_idx",
+        "parameter_type": "float",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "prone_num",
+        "parameter_type": "int",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "prone_idx",
+        "parameter_type": "float",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "right_num",
+        "parameter_type": "int",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "right_idx",
+        "parameter_type": "float",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "upright_num",
+        "parameter_type": "int",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "upright_idx",
+        "parameter_type": "float",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "left_num",
+        "parameter_type": "int",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "left_idx",
+        "parameter_type": "float",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "unknown_num",
+        "parameter_type": "int",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "unknown_idx",
+        "parameter_type": "float",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "plm_lm_num",
+        "parameter_type": "int",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "plm_lm_idx",
+        "parameter_type": "float",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "plm_rrlm_num",
+        "parameter_type": "int",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "plm_rrlm_idx",
+        "parameter_type": "float",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "alma_num",
+        "parameter_type": "int",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "alma_idx",
+        "parameter_type": "float",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "hft_num",
+        "parameter_type": "int",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "hft_idx",
+        "parameter_type": "float",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "active_move_num",
+        "parameter_type": "int",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "active_move_idx",
+        "parameter_type": "float",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "avg_hr_tst",
+        "parameter_type": "float",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "avg_hr_trt",
+        "parameter_type": "float",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "max_hr_tst",
+        "parameter_type": "float",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "max_hr_trt",
+        "parameter_type": "float",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "min_hr_tst",
+        "parameter_type": "float",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "min_hr_trt",
+        "parameter_type": "float",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "heartrate_increase_num",
+        "parameter_type": "int",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "asystole_num",
+        "parameter_type": "int",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "sinus_tachycardia_num",
+        "parameter_type": "int",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "narrow_complex_tachycardia_num",
+        "parameter_type": "int",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "wide_complex_tachycardia_num",
+        "parameter_type": "int",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "bradycardia_num",
+        "parameter_type": "int",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "atrial_fibrillation_num",
+        "parameter_type": "int",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "other_arrhythmia_num",
+        "parameter_type": "int",
+        "evaluation_function": [
+            "r2",
+            "ttest",
+            "rmse",
+            "deming_regression",
+            "bland_altman"
+        ]
+    },
+    {
+        "parameter_name": "sleep_stage_5",
+        "parameter_type": "class",
+        "evaluation_function": [
+            "accuracy",
+            "sensitivity",
+            "specificity",
+            "kappa",
+            "calculate_confusion_matrix"
+        ]
+    },
+    {
+        "parameter_name": "sleep_stage_3",
+        "parameter_type": "class",
+        "evaluation_function": [
+            "accuracy",
+            "sensitivity",
+            "specificity",
+            "kappa",
+            "calculate_confusion_matrix"
+        ]
+    }
+]

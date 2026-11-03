@@ -1,0 +1,761 @@
+[
+    {
+        "db_name": "abc",
+        "output_parameter_list": [
+            "tst",
+            "s1",
+            "s2",
+            "s3",
+            "r",
+            "s1_tst",
+            "s2_tst",
+            "s3_tst",
+            "sr_tst",
+            "ahi",
+            "oa_idx",
+            "ca_idx",
+            "total_hypopnea_idx",
+            "oahi_idx",
+            "cahi_idx",
+            "avg_hr_tst",
+            "sleep_stage_5",
+            "sleep_stage_3"
+        ],
+        "input_mapping_dict": {
+            "eeg_f3": [
+                "F3"
+            ],
+            "eeg_f4": [
+                "F4"
+            ],
+            "eeg_c3": [
+                "C3"
+            ],
+            "eeg_c4": [
+                "C4"
+            ],
+            "eeg_o1": [
+                "O1"
+            ],
+            "eeg_o2": [
+                "O2"
+            ],
+            "eeg_m1": [
+                "M1"
+            ],
+            "eeg_m2": [
+                "M2"
+            ],
+            "eog_loc": [
+                "E1"
+            ],
+            "eog_roc": [
+                "E2"
+            ],
+            "ecg_1": [
+                "ECG1"
+            ],
+            "ecg_2": [
+                "ECG2"
+            ],
+            "emg_lleg1": [
+                "LLeg1"
+            ],
+            "emg_lleg2": [
+                "LLeg2"
+            ],
+            "emg_rleg1": [
+                "RLeg1"
+            ],
+            "emg_rleg2": [
+                "RLeg2"
+            ],
+            "emg_lchin": [
+                "Chin2"
+            ],
+            "emg_rchin": [
+                "Chin3"
+            ],
+            "emg_cchin": [
+                "Chin1"
+            ],
+            "airflow": [
+                "Airflow"
+            ],
+            "abdomen": [
+                "Abdo"
+            ],
+            "thorax": [
+                "Thor"
+            ],
+            "sum": [
+                "Sum"
+            ],
+            "snore": [
+                "Snore"
+            ],
+            "position": [
+                "PosSensor"
+            ],
+            "oxstat": [
+                "Ox Status"
+            ],
+            "pulse": [
+                "Pulse"
+            ],
+            "spo2": [
+                "SpO2"
+            ],
+            "nasal_pressure": [
+                "Nasal Pressure"
+            ],
+            "cpap_flow": [
+                "CPAP Flow"
+            ],
+            "cpap_press": [
+                "CPAP Press"
+            ],
+            "pleth": [
+                "Pleth"
+            ]
+        }
+    },
+    {
+        "db_name": "apples",
+        "output_parameter_list": [
+            "trt",
+            "tst",
+            "waso",
+            "sleep_efficiency",
+            "s1",
+            "s2",
+            "s3",
+            "r",
+            "sleep_latency",
+            "sleep_r_latency_from_sleep_onset",
+            "s1_tst",
+            "s2_tst",
+            "s3_tst",
+            "sr_tst",
+            "total_arousals_num",
+            "total_arousals_idx",
+            "ahi",
+            "oa_num",
+            "oa_idx",
+            "ca_num",
+            "ca_idx",
+            "ma_num",
+            "ma_idx",
+            "total_hypopnea_num",
+            "total_hypopnea_idx",
+            "odi_idx",
+            "plm_lm_num",
+            "sleep_stage_5",
+            "sleep_stage_3"
+        ],
+        "input_mapping_dict": {
+            "eeg_c3_m2": [
+                "C3_M2"
+            ],
+            "eeg_c4_m1": [
+                "C4_M1"
+            ],
+            "eeg_o1_m2": [
+                "O1_M2"
+            ],
+            "eeg_o2_m1": [
+                "O2_M1"
+            ],
+            "eog_loc": [
+                "LOC"
+            ],
+            "eog_roc": [
+                "ROC"
+            ],
+            "ecg_lead2_all": [
+                "ECG"
+            ],
+            "emg_leg": [
+                "LEG"
+            ],
+            "emg_subchin": [
+                "EMG"
+            ],
+            "abdomen": [
+                "abdomen"
+            ],
+            "thorax": [
+                "thorax"
+            ],
+            "snore": [
+                "snore"
+            ],
+            "pulse": [
+                "pulse"
+            ],
+            "spo2": [
+                "SpO2"
+            ],
+            "nasal_pressure": [
+                "nasal_pres"
+            ],
+            "thermistor": [
+                "thermistor"
+            ]
+        }
+    },
+    {
+        "db_name": "cfs",
+        "output_parameter_list": [
+            "trt",
+            "tst",
+            "waso",
+            "sleep_efficiency",
+            "s1",
+            "s2",
+            "s3",
+            "r",
+            "sleep_latency",
+            "sleep_r_latency_from_sleep_onset",
+            "s1_tst",
+            "s2_tst",
+            "s3_tst",
+            "sr_tst",
+            "total_arousals_idx",
+            "ahi",
+            "total_apnea_num",
+            "oa_num",
+            "oa_idx",
+            "ca_num",
+            "ca_idx",
+            "oahi_idx",
+            "cahi_idx",
+            "total_lm_num",
+            "plm_lm_num",
+            "avg_hr_trt",
+            "max_hr_trt",
+            "min_hr_trt",
+            "bradycardia_num",
+            "sleep_stage_5",
+            "sleep_stage_3"
+        ],
+        "input_mapping_dict": {
+            "eeg_c3": [
+                "C3"
+            ],
+            "eeg_c4": [
+                "C4"
+            ],
+            "eeg_m1": [
+                "M1"
+            ],
+            "eeg_m2": [
+                "M2"
+            ],
+            "eog_loc": [
+                "LOC"
+            ],
+            "eog_roc": [
+                "ROC"
+            ],
+            "ecg_1": [
+                "ECG1"
+            ],
+            "ecg_2": [
+                "ECG2"
+            ],
+            "movement_lleg": [
+                "L Leg"
+            ],
+            "movement_rleg": [
+                "R Leg"
+            ],
+            "emg_lchin": [
+                "EMG2"
+            ],
+            "emg_rchin": [
+                "EMG3"
+            ],
+            "emg_cchin": [
+                "EMG1"
+            ],
+            "airflow": [
+                "AIRFLOW"
+            ],
+            "abdomen": [
+                "ABDO EFFORT"
+            ],
+            "thorax": [
+                "THOR EFFORT"
+            ],
+            "sum": [
+                "SUM"
+            ],
+            "snore": [
+                "SNORE"
+            ],
+            "position": [
+                "POSITION"
+            ],
+            "oxstat": [
+                "OX STATUS"
+            ],
+            "pulse": [
+                "PULSE"
+            ],
+            "spo2": [
+                "SpO2"
+            ],
+            "sao2": [
+                "SaO2"
+            ],
+            "nasal_pressure": [
+                "NASAL PRES"
+            ],
+            "pleth": [
+                "PlethWV"
+            ],
+            "hr": [
+                "HRate"
+            ]
+        }
+    },
+    {
+        "db_name": "mesa",
+        "output_parameter_list": [
+            "trt",
+            "tst",
+            "lights_out",
+            "lights_on",
+            "waso",
+            "sleep_onset",
+            "sleep_efficiency",
+            "s1",
+            "s2",
+            "s3",
+            "r",
+            "sleep_latency",
+            "sleep_r_latency_from_sleep_onset",
+            "s1_tst",
+            "s2_tst",
+            "s3_tst",
+            "sr_tst",
+            "plm_arousals_num",
+            "snore_arousals_num",
+            "total_arousals_idx",
+            "ahi",
+            "total_apnea_num",
+            "oa_idx",
+            "ca_idx",
+            "oahi_idx",
+            "periodic_breathing_num",
+            "avg_hr_tst",
+            "max_hr_tst",
+            "min_hr_tst",
+            "sleep_stage_5",
+            "sleep_stage_3"
+        ],
+        "input_mapping_dict": {
+            "eeg_c4_m1": [
+                "EEG3"
+            ],
+            "eeg_fz_cz": [
+                "EEG1"
+            ],
+            "eeg_cz_oz": [
+                "EEG2"
+            ],
+            "eog_loc": [
+                "EOG-L"
+            ],
+            "eog_roc": [
+                "EOG-R"
+            ],
+            "ecg_lead2_all": [
+                "EKG"
+            ],
+            "movement_leg": [
+                "Leg"
+            ],
+            "emg_chin_linked": [
+                "EMG"
+            ],
+            "abdomen": [
+                "Abdo"
+            ],
+            "thorax": [
+                "Thor"
+            ],
+            "position": [
+                "Pos"
+            ],
+            "oxstat": [
+                "OxStatus"
+            ],
+            "spo2": [
+                "SpO2"
+            ],
+            "nasal_pressure": [
+                "Flow"
+            ],
+            "pleth": [
+                "Pleth"
+            ],
+            "thermistor": [
+                "Aux_AC",
+                "Therm"
+            ],
+            "hr": [
+                "HR"
+            ]
+        }
+    },
+    {
+        "db_name": "shhs",
+        "output_parameter_list": [
+            "trt",
+            "tst",
+            "waso",
+            "sleep_onset",
+            "sleep_efficiency",
+            "s1",
+            "s2",
+            "s3",
+            "sleep_latency",
+            "sleep_r_latency_from_sleep_onset",
+            "s1_tst",
+            "s2_tst",
+            "s3_tst",
+            "sr_tst",
+            "total_arousals_idx",
+            "ahi",
+            "oa_idx",
+            "ca_idx",
+            "oahi_idx",
+            "cahi_idx",
+            "sleep_stage_5",
+            "sleep_stage_3"
+        ],
+        "input_mapping_dict": {
+            "eeg_c3_m2": [
+                "EEG(sec)"
+            ],
+            "eeg_c4_m1": [
+                "EEG"
+            ],
+            "eog_loc": [
+                "EOG(L)"
+            ],
+            "eog_roc": [
+                "EOG(R)"
+            ],
+            "ecg_lead2_all": [
+                "ECG"
+            ],
+            "emg_subchin": [
+                "EMG"
+            ],
+            "airflow": [
+                "NEW AIR",
+                "AIRFLOW"
+            ],
+            "abdomen": [
+                "ABDO RES"
+            ],
+            "thorax": [
+                "THOR RES"
+            ],
+            "position": [
+                "POSITION"
+            ],
+            "oxstat": [
+                "OX stat",
+                "OX STAT"
+            ],
+            "sao2": [
+                "SaO2"
+            ],
+            "hr": [
+                "H.R.",
+                "PR"
+            ]
+        }
+    },
+    {
+        "db_name": "sof",
+        "output_parameter_list": [
+            "trt",
+            "tst",
+            "lights_out",
+            "lights_on",
+            "sleep_onset",
+            "sleep_efficiency",
+            "s1",
+            "r",
+            "sleep_latency",
+            "sleep_r_latency_from_sleep_onset",
+            "s1_tst",
+            "s2_tst",
+            "s3_tst",
+            "sr_tst",
+            "lm_arousals_num",
+            "plm_arousals_num",
+            "total_arousals_idx",
+            "ahi",
+            "oa_idx",
+            "ca_idx",
+            "oahi_idx",
+            "cahi_idx",
+            "total_lm_num",
+            "plm_lm_num",
+            "sleep_stage_5",
+            "sleep_stage_3"
+        ],
+        "input_mapping_dict": {
+            "eeg_c3": [
+                "C3"
+            ],
+            "eeg_c4": [
+                "C4"
+            ],
+            "eeg_m1": [
+                "A1"
+            ],
+            "eeg_m2": [
+                "A2"
+            ],
+            "eog_loc": [
+                "LOC"
+            ],
+            "eog_roc": [
+                "ROC"
+            ],
+            "ecg_1": [
+                "ECG1"
+            ],
+            "ecg_2": [
+                "ECG2"
+            ],
+            "movement_lleg": [
+                "Leg/L"
+            ],
+            "movement_rleg": [
+                "Leg/R"
+            ],
+            "emg_lchin": [
+                "L Chin",
+                "EMG/L"
+            ],
+            "emg_rchin": [
+                "R Chin",
+                "EMG/R"
+            ],
+            "airflow": [
+                "Airflow"
+            ],
+            "abdomen": [
+                "Abdominal"
+            ],
+            "thorax": [
+                "Thoracic"
+            ],
+            "position": [
+                "Position"
+            ],
+            "oxstat": [
+                "STAT"
+            ],
+            "sao2": [
+                "SAO2"
+            ],
+            "cannula_flow": [
+                "Cannula Flow"
+            ],
+            "nasal_pressure": [
+                "Nasal Pressure"
+            ],
+            "hr": [
+                "HR"
+            ]
+        }
+    },
+    {
+        "db_name": "wsc",
+        "output_parameter_list": [
+            "tst",
+            "waso",
+            "sleep_efficiency",
+            "sleep_latency",
+            "sleep_r_latency_from_sleep_onset",
+            "s1_tst",
+            "s2_tst",
+            "s3_tst",
+            "sr_tst",
+            "sleep_stage_5",
+            "sleep_stage_3"
+        ],
+        "input_mapping_dict": {
+            "eeg_f3_m2": [
+                "F3_M2"
+            ],
+            "eeg_fz_m2": [
+                "Fz_M2"
+            ],
+            "eeg_c3_m2": [
+                "C3_M2"
+            ],
+            "eeg_cz_m2": [
+                "Cz_M2"
+            ],
+            "eeg_o1_m2": [
+                "O1_M2"
+            ],
+            "eeg_pz_m2": [
+                "Pz_M2"
+            ],
+            "eog_loc": [
+                "E1"
+            ],
+            "eog_roc": [
+                "E2"
+            ],
+            "ecg_lead2_all": [
+                "ECG"
+            ],
+            "emg_leg": [
+                "lleg_r"
+            ],
+            "emg_chin_linked": [
+                "cchin_l",
+                "chin"
+            ],
+            "airflow": [
+                "flow"
+            ],
+            "snore": [
+                "snore"
+            ],
+            "position": [
+                "position"
+            ],
+            "spo2": [
+                "spo2"
+            ],
+            "nasal_pressure": [
+                "nas_pres"
+            ],
+            "nasal_flow": [
+                "nasalflow"
+            ],
+            "oral_flow": [
+                "oralflow"
+            ]
+        }
+    },
+    {
+        "db_name": "mros",
+        "output_parameter_list": [
+            "trt",
+            "tst",
+            "waso",
+            "s1",
+            "s2",
+            "s3",
+            "r",
+            "s1_tst",
+            "s2_tst",
+            "s3_tst",
+            "sr_tst",
+            "total_arousals_idx",
+            "ahi",
+            "oa_idx",
+            "ca_idx",
+            "oahi_idx",
+            "cahi_idx",
+            "total_plm_num",
+            "total_plm_idx",
+            "highest_heart_rate_during_sleep",
+            "lowest_heart_rate_during_sleep",
+            "bradycardia_num",
+            "sleep_stage_5",
+            "sleep_stage_3"
+        ],
+        "input_mapping_dict": {
+            "eeg_c3": [
+                "C3"
+            ],
+            "eeg_c4": [
+                "C4"
+            ],
+            "eeg_m1": [
+                "A1",
+                "M1"
+            ],
+            "eeg_m2": [
+                "A2",
+                "M2"
+            ],
+            "eog_loc": [
+                "LOC",
+                "E1"
+            ],
+            "eog_roc": [
+                "ROC",
+                "E2"
+            ],
+            "ecg_1": [
+                "ECG L",
+                "ECGL"
+            ],
+            "ecg_2": [
+                "ECG R",
+                "ECGR"
+            ],
+            "movement_lleg": [
+                "Leg L"
+            ],
+            "movement_rleg": [
+                "Leg R"
+            ],
+            "emg_lchin": [
+                "L Chin",
+                "LChin"
+            ],
+            "emg_rchin": [
+                "R Chin",
+                "RChin"
+            ],
+            "airflow": [
+                "Airflow"
+            ],
+            "abdomen": [
+                "Abdominal",
+                "ABD"
+            ],
+            "thorax": [
+                "Thoracic",
+                "Chest"
+            ],
+            "position": [
+                "Position"
+            ],
+            "oxstat": [
+                "STAT"
+            ],
+            "spo2": [
+                "SpO2"
+            ],
+            "sao2": [
+                "SaO2",
+                "SAO2"
+            ],
+            "cannula_flow": [
+                "Cannula Flow",
+                "CannulaFlow"
+            ],
+            "hr": [
+                "HR"
+            ]
+        }
+    }
+]

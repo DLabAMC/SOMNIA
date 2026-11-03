@@ -1,0 +1,67 @@
+# Secrets / local env
+.env
+**/.env
+!.env.example
+
+# Python
+**/__pycache__/
+*.pyc
+.pytest_cache/
+htmlcov/
+.coverage
+.venv*/
+venv/
+
+# Node / frontend build
+**/node_modules/
+**/build/
+**/.cache/
+
+# Large offline wheels / CUDA bundles (never commit)
+**/packages/
+**/cuda118_packages/
+**/sleepECG_packages/
+*.tar.gz
+*.whl
+*.zip
+
+# Local data volumes / runtime (do not ship generated demo EDFs)
+data/mongo/
+data/redis/
+data/mongo-express/
+data/edf/user_submit/
+data/edf/user_account/
+data/edf/data/edf_transform_v4/**
+!data/edf/data/edf_transform_v4/README.md
+logs/
+*.log
+
+# Clinical / internal (must not ship in public repo)
+**/asan_results.json
+**/amc_results.json
+paper_analysis/
+legacy_file/
+.agent-backups/
+docs/*코드공개*
+docs/PERFORMANCE_GAP_DIAGNOSIS.md
+**/ROLLBACK-*.md
+
+# Local worker / smoke artifacts
+shared/user_submit/
+submission.zip
+**/submission.zip
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Backups / copies
+**/backup/
+* copy.*
+*copy.jsx
+
+# Transfer bundles (download locally; do not push)
+SOMNIA_for_local_push.tar.gz
+SOMNIA_for_local_push.zip

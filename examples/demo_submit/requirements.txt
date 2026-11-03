@@ -1,0 +1,1 @@
+# Demo uses packages already provided by the platform image.

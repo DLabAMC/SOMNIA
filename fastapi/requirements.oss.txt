@@ -1,0 +1,35 @@
+# PyPI-installable deps for the public / online Docker build.
+# Air-gapped hosts should keep using fastapi.dockerfile + local wheels instead.
+
+fastapi[all]
+uvicorn[standard]
+# motor 3.x requires pymongo>=4; keep motor 2.5.x with the app's pymongo 3.11 pin
+pymongo==3.11.3
+motor==2.5.1
+pydantic
+aiofiles
+pytz
+numpy
+pandas
+scipy
+scikit-learn
+statsmodels
+matplotlib
+websockets
+fastapi-mail
+bcrypt
+pyjwt
+python-dotenv
+rq==1.10.1
+redis==3.5.3
+pyedflib==0.1.38
+mne
+pytest
+pytest-mock
+pytest-asyncio
+pytest-cov
+
+# CPU PyTorch for portable submission evaluation (no NVIDIA required).
+# Lab/GPU hosts should use docker-compose.yml + local cuda118 wheels instead.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.2.2

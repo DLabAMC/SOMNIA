@@ -1,0 +1,23 @@
+{
+  "summary": {
+    "total": 2,
+    "matched": 2,
+    "all_matched": true
+  },
+  "per_edf": [
+    {
+      "edf_name": "mesa-sleep-0001.edf",
+      "key": "sleep_stage_5",
+      "actual_epochs": 300,
+      "predicted_epochs": 300,
+      "status": "OK"
+    },
+    {
+      "edf_name": "mesa-sleep-0002.edf",
+      "key": "sleep_stage_5",
+      "actual_epochs": 150,
+      "predicted_epochs": 150,
+      "status": "OK"
+    }
+  ]
+}

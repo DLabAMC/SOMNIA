@@ -1,0 +1,36 @@
+[
+    {
+        "create_time": "2024-12-06T17:47:03.711830+09:00",
+        "approved_time": "2024-12-13T17:59:40.502237+09:00",
+        "recent_modify_time": "2024-12-13T17:59:40.502237+09:00",
+        "login_id": "Fakeuser1",
+        "login_pw": "$2b$12$YzQNIcmht0211MtnZ3uKUuwmLzskDNGF1tNhRJGsIRQfdZu2UEpzS",
+        "user_type": "personal",
+        "name": "홍길동",
+        "phone_number": "01012345678",
+        "email": "fakeuser@gmail.com",
+        "organization": "ulsan university",
+        "business_info": "",
+        "membership_level": "Free"
+    },
+    {
+        "create_time": "2024-12-06T17:51:08.799687+09:00",
+        "approved_time": "2024-12-13T17:59:40.502237+09:00",
+        "recent_modify_time": "2024-12-13T17:59:40.502237+09:00",
+        "login_id": "Fakebus1",
+        "login_pw": "$2b$12$DSIkvrpr/ILPlCHGZDU2r.DiLY/2CUzNOiJIQEgZVzX.ya5r3Y3lO",
+        "user_type": "business",
+        "name": "최지혜",
+        "phone_number": "01087654321",
+        "email": "fakebus@gmail.com",
+        "business_info": {
+            "business_registration_number": "temp_num",
+            "business_file_path": "temp_path",
+            "business_name": "dlab",
+            "business_address": "서울 송파구 올림픽로43길 88 서울아산병원",
+            "business_tel": "03112333322",
+            "department": "IT"
+        },
+        "membership_level": "Free"
+    }
+]

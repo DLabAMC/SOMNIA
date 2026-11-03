@@ -1,0 +1,10 @@
+[
+    {
+        "create_time": "2024-12-06T17:47:03.711830+09:00",
+        "login_id": "Fakeadmin1",
+        "login_pw": "$2b$12$QEcpqCx04mJB1SH6P304MepJ3k74PqiGALVdHb9F0F9AfsypEpoPG",
+        "name": "김철수",
+        "phone_number": "01012345678",
+        "email": "fakeadmin@gmail.com"
+    }
+]
